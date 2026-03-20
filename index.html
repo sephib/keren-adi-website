@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>קרן עדי - קידום אמנות ותרבות בזיקה לערכים יהודיים</title>
+  <meta name="description" content="קרן עדי - קידום אמנות ותרבות בזיקה לערכים יהודיים, זהות וקהילה. לזכרה של עדי דרמר (בלומברג) ז&quot;ל.">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gallery-white': '#FAFAFA',
+            'jerusalem-stone': '#E8E4DC',
+            'desert-sand': '#D4A574',
+            'israel-blue': '#2D5F7F',
+            'night-sky': '#1A3A52',
+            'midnight': '#0D1F2D',
+            'pomegranate': '#E63946',
+            'sunset-coral': '#FF6B77',
+            'olive-gold': '#B8895D',
+          },
+          fontFamily: {
+            'heading': ['Assistant', 'sans-serif'],
+            'body': ['Assistant', 'sans-serif'],
+            'serif': ['Frank Ruhl Libre', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Assistant (Hebrew), Frank Ruhl Libre (serif accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Frank+Ruhl+Libre:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gallery-white text-[#2A2A2A] font-body">
+
+  <!-- ============================================ -->
+  <!-- NAVIGATION -->
+  <!-- ============================================ -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <a href="#" class="text-white font-heading font-bold text-xl">קרן עדי</a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center space-x-reverse space-x-8">
+          <a href="#current" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">אודות</a>
+          <a href="#current" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">יוזמה נוכחית</a>
+          <a href="#vision" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">החזון שלנו</a>
+          <a href="#initiatives" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">יוזמות</a>
+          <a href="#publications" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">פרסומים</a>
+          <a href="#contact" class="nav-link text-white/80 hover:text-white transition-colors text-sm font-heading">צור קשר</a>
+          <a href="en/index.html" class="text-desert-sand hover:text-white transition-colors text-sm font-heading">English</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="md:hidden text-white" aria-label="תפריט">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="#current" class="block py-2 text-white/80 hover:text-white text-sm font-heading">אודות</a>
+        <a href="#current" class="block py-2 text-white/80 hover:text-white text-sm font-heading">יוזמה נוכחית</a>
+        <a href="#vision" class="block py-2 text-white/80 hover:text-white text-sm font-heading">החזון שלנו</a>
+        <a href="#initiatives" class="block py-2 text-white/80 hover:text-white text-sm font-heading">יוזמות</a>
+        <a href="#publications" class="block py-2 text-white/80 hover:text-white text-sm font-heading">פרסומים</a>
+        <a href="#contact" class="block py-2 text-white/80 hover:text-white text-sm font-heading">צור קשר</a>
+        <a href="en/index.html" class="block py-2 text-desert-sand text-sm font-heading">English</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- 1. HERO SECTION -->
+  <!-- ============================================ -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <!-- Background image -->
+    <div class="absolute inset-0 bg-midnight">
+      <img src="assets/images/hero/hero-bg.jpg" alt="תמונת רקע - יחיד ויחד" class="w-full h-full object-cover opacity-60" onerror="this.style.display='none'">
+    </div>
+    <!-- Gradient overlay -->
+    <div class="absolute inset-0 bg-gradient-to-t from-midnight/90 via-midnight/40 to-transparent"></div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold text-gallery-white tracking-tight mb-4">
+        קרן עדי
+      </h1>
+      <p class="text-lg md:text-xl text-gallery-white/80 max-w-2xl mx-auto mb-4">
+        קידום אמנות ותרבות מתוך זיקה לערכים יהודיים, זהות וקהילה
+      </p>
+      <p class="text-base text-desert-sand italic font-serif mb-10">
+        לזכרה של עדי דרמר (בלומברג) ז"ל
+      </p>
+      <a href="#current" class="inline-block bg-pomegranate hover:bg-pomegranate/90 text-white font-heading font-semibold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5">
+        &larr; גלו את פעילותנו
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/60 animate-bounce">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 2. CURRENT FOCUS: יוזמה לאחר 7 באוקטובר -->
+  <!-- ============================================ -->
+  <section id="current" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row gap-12 items-center">
+        <!-- Right in RTL: Image -->
+        <div class="w-full md:w-1/2">
+          <div class="relative rounded-xl overflow-hidden shadow-lg">
+            <img src="assets/images/posters/poster-shever-ve-tikun.png" alt="שבר ותיקון - פוסטר" class="w-full aspect-[4/5] object-cover bg-jerusalem-stone">
+          </div>
+        </div>
+
+        <!-- Left in RTL: Content -->
+        <div class="w-full md:w-1/2">
+          <span class="inline-block text-xs font-heading tracking-wider text-pomegranate font-semibold mb-4 bg-pomegranate/10 px-3 py-1 rounded-full">
+            יוזמה נוכחית | 2024 ואילך
+          </span>
+          <h2 class="font-heading text-3xl md:text-4xl font-bold text-midnight mb-2">
+            שבר ותיקון
+          </h2>
+          <h3 class="font-heading text-xl md:text-2xl text-night-sky mb-6">
+            יוזמה תרבותית לאמני עוטף עזה
+          </h3>
+
+          <div class="border-r-4 border-pomegranate pr-6 space-y-4 text-[#666] leading-relaxed">
+            <p>
+              בעקבות אירועי ה-7 באוקטובר 2023, קרן עדי השיקה יוזמה תרבותית המוקדשת לתמיכה באמנים מקהילות עוטף עזה.
+            </p>
+            <p>
+              היוזמה מונצחת לזכרו של <strong class="text-midnight">אבי אצילי ז"ל</strong>, אמן מקיבוץ ניר עוז שיצירתו גילמה קשר עמוק לאדמה, לחומר, לחיי היומיום ולקהילה.
+            </p>
+            <p>
+              בניגוד לתחרויות מסורתיות, מדובר בתהליך יצירתי משמעותי הממוקד בקהילה — תמיכה באמנים בעודם בונים מחדש ויוצרים מול אובדן עמוק.
+            </p>
+          </div>
+
+          <blockquote class="mt-6 text-lg font-serif italic text-olive-gold">
+            "קשר עמוק לאדמה, לחומר, לחיי היומיום, לקהילה"
+            <span class="block text-sm text-[#999] mt-1 not-italic">&mdash; הפילוסופיה האמנותית של אבי אצילי</span>
+          </blockquote>
+
+          <div class="flex flex-wrap gap-4 mt-8">
+            <a href="#contact" class="bg-pomegranate hover:bg-pomegranate/90 text-white font-heading font-semibold px-6 py-3 rounded-lg transition-all duration-200 hover:shadow-md">
+              תמכו באמנים
+            </a>
+            <a href="#" class="border-2 border-night-sky text-night-sky hover:bg-night-sky hover:text-white font-heading font-semibold px-6 py-3 rounded-lg transition-all duration-200">
+              למידע נוסף
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 3. VISION: החזון שלנו -->
+  <!-- ============================================ -->
+  <section id="vision" class="py-16 md:py-24 bg-jerusalem-stone/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-midnight mb-12">החזון שלנו</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-pomegranate/10 flex items-center justify-center">
+            <svg class="w-8 h-8 text-pomegranate" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">תרבות כדיאלוג</h3>
+          <p class="text-[#666] leading-relaxed">
+            אנחנו יוצרים מרחבים בהם אמנות ישראלית עכשווית פוגשת מחשבה יהודית, ומטפחים שיח תרבותי משמעותי מעבר לגבולות.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-desert-sand/20 flex items-center justify-center">
+            <svg class="w-8 h-8 text-desert-sand" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">ערכים יהודיים וזהות</h3>
+          <p class="text-[#666] leading-relaxed">
+            חוקרים כיצד ערכים יהודיים, טקסטים ומסורות מאירים ביטוי יצירתי עכשווי — מכבדים מורשת תוך חיבוק חדשנות.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-israel-blue/10 flex items-center justify-center">
+            <svg class="w-8 h-8 text-israel-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">אמנות ממוקדת קהילה</h3>
+          <p class="text-[#666] leading-relaxed">
+            אמנות לא נוצרת בבידוד. אנחנו תומכים באמנים בתוך קהילותיהם, ומחברים יצירתיות אישית לזהות קולקטיבית.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pull Quote -->
+      <blockquote class="max-w-3xl mx-auto text-2xl md:text-3xl font-serif italic text-[#666] leading-relaxed">
+        "הביטוי היהודי באמנות העכשווית יוצר גשר בין חוכמה עתיקה לבין יצירתיות מודרנית"
+        <cite class="block text-sm text-[#999] mt-4 not-italic font-body">
+          מתוך "מהי הבעה יהודית באמנות?", כנס קרן עדי 2007
+        </cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 4. PAST INITIATIVES: היוזמות שלנו -->
+  <!-- ============================================ -->
+  <section id="initiatives" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-midnight text-center mb-4">היוזמות שלנו</h2>
+      <p class="text-center text-[#666] mb-12">2005 &ndash; 2012</p>
+
+      <!-- Timeline (desktop) -->
+      <div class="hidden md:flex items-center justify-center mb-12">
+        <div class="flex items-center gap-0">
+          <div class="text-center">
+            <div class="w-4 h-4 rounded-full bg-pomegranate mx-auto"></div>
+            <p class="text-xs text-[#999] mt-2 font-heading">2005-06</p>
+          </div>
+          <div class="w-32 h-0.5 bg-pomegranate/30"></div>
+          <div class="text-center">
+            <div class="w-4 h-4 rounded-full bg-pomegranate mx-auto"></div>
+            <p class="text-xs text-[#999] mt-2 font-heading">2008</p>
+          </div>
+          <div class="w-32 h-0.5 bg-pomegranate/30"></div>
+          <div class="text-center">
+            <div class="w-4 h-4 rounded-full bg-pomegranate mx-auto"></div>
+            <p class="text-xs text-[#999] mt-2 font-heading">2012</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Initiative Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- YahidVeYahad -->
+        <div class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-200">
+          <div class="relative overflow-hidden">
+            <img src="assets/images/covers/yahid-ve-yahad.png" alt="כריכת הספר יחיד ויחד" class="w-full aspect-[3/4] object-cover bg-israel-blue/10 group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-heading tracking-wider text-[#999]">2005&ndash;2006</span>
+            <h3 class="font-heading text-xl font-bold text-midnight mt-1">יחיד ויחד</h3>
+            <h4 class="text-night-sky mb-3">יוזמה חינוכית</h4>
+            <p class="text-sm text-[#666] mb-4">תכנית בית ספרית לשילוב מחשבה יהודית ותרבות עכשווית בחינוך הישראלי.</p>
+            <button class="initiative-toggle text-pomegranate text-sm font-semibold hover:underline flex items-center gap-1" data-target="yahid-details">
+              קראו עוד <svg class="w-4 h-4 transition-transform duration-200 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="yahid-details" class="hidden mt-4 pt-4 border-t border-gray-100 space-y-3 text-sm text-[#666]">
+              <p>יוזמה חינוכית שהגיעה ליותר מ-50 בתי ספר עם למעלה מ-200 פרויקטים של תלמידים, תכניות הכשרת מורים ואנתולוגיית מקורות שפורסמה.</p>
+              <div class="flex gap-4 text-center">
+                <div><span class="block text-2xl font-bold text-midnight">50+</span><span class="text-xs text-[#999]">בתי ספר</span></div>
+                <div><span class="block text-2xl font-bold text-midnight">200+</span><span class="text-xs text-[#999]">פרויקטים</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SheverVeTikun -->
+        <div class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-200">
+          <div class="relative overflow-hidden">
+            <img src="assets/images/covers/shever-ve-tikun.png" alt="כריכת הספר שבר ותיקון" class="w-full aspect-[3/4] object-cover bg-gray-100 group-hover:scale-105 transition-transform duration-300">
+            <span class="absolute top-3 left-3 bg-sunset-coral text-white text-xs font-heading font-semibold px-3 py-1 rounded-full">רלוונטי במיוחד היום</span>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-heading tracking-wider text-[#999]">2008</span>
+            <h3 class="font-heading text-xl font-bold text-midnight mt-1">שבר ותיקון</h3>
+            <h4 class="text-night-sky mb-3">במחשבה, באמנות ובחברה</h4>
+            <p class="text-sm text-[#666] mb-4">חקירת נושאי שבירה ותיקון דרך עדשות בין-תחומיות — במחשבה, באמנות ובחברה.</p>
+            <button class="initiative-toggle text-pomegranate text-sm font-semibold hover:underline flex items-center gap-1" data-target="shever-details">
+              קראו עוד <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="shever-details" class="hidden mt-4 pt-4 border-t border-gray-100 space-y-3 text-sm text-[#666]">
+              <p>תערוכה ופרסום החוקרים טראומה וריפוי, תיקון תרבותי ובנייה מחדש של קהילה. המתודולוגיה משלבת טקסטי מקורות מסורתיים עם אמנות עכשווית.</p>
+              <p class="italic text-olive-gold">"רלוונטי מאוד ליוזמה שלנו לאחר 7 באוקטובר"</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ad Kan Umikan -->
+        <div class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-200">
+          <div class="relative overflow-hidden">
+            <img src="assets/images/covers/ad-kan-umikan.jpg" alt="פוסטר עד כאן ומכאן" class="w-full aspect-[3/4] object-cover bg-pomegranate/5 group-hover:scale-105 transition-transform duration-300">
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-heading tracking-wider text-[#999]">2012</span>
+            <h3 class="font-heading text-xl font-bold text-midnight mt-1">עד כאן ומכאן</h3>
+            <h4 class="text-night-sky mb-3">סקירה > תצפית</h4>
+            <p class="text-sm text-[#666] mb-4">כנס דו-יומי במוזיאון ישראל הבוחן את האמנויות בישראל במגוון תחומים.</p>
+            <button class="initiative-toggle text-pomegranate text-sm font-semibold hover:underline flex items-center gap-1" data-target="adkan-details">
+              קראו עוד <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="adkan-details" class="hidden mt-4 pt-4 border-t border-gray-100 space-y-3 text-sm text-[#666]">
+              <p>כנס דו-יומי במוזיאון ישראל (18-19 בדצמבר 2012) שסקר שירה, אמנות חזותית, קולנוע, עיצוב, אדריכלות, מוזיקה, תיאטרון ומקורות יהודיים.</p>
+              <div class="flex flex-wrap gap-4 text-center">
+                <div><span class="block text-2xl font-bold text-midnight">47</span><span class="text-xs text-[#999]">מאמרים</span></div>
+                <div><span class="block text-2xl font-bold text-midnight">20+</span><span class="text-xs text-[#999]">תורמים</span></div>
+                <div><span class="block text-2xl font-bold text-midnight">300+</span><span class="text-xs text-[#999]">משתתפים</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 5. PUBLICATIONS: הפרסומים שלנו -->
+  <!-- ============================================ -->
+  <section id="publications" class="py-16 md:py-24 bg-jerusalem-stone/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-midnight text-center mb-3">הפרסומים שלנו</h2>
+      <p class="text-center text-[#666] mb-12">חקירת אמנות, תרבות וערכים יהודיים דרך מחקר בין-תחומי</p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+
+        <!-- Book 1: Gvulot Shel Kdusha -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/gvulot-kdusha.png" alt="כריכת הספר גבולות של קדושה" class="w-full aspect-[2/3] object-cover bg-jerusalem-stone">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">גבולות של קדושה</h4>
+          <p class="text-xs text-[#999] italic">בחברה, במחשבה ובאמנות</p>
+        </div>
+
+        <!-- Book 2: Orim -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/orim.png" alt="כריכת הספר אורים" class="w-full aspect-[2/3] object-cover bg-desert-sand/20">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">אורים</h4>
+          <p class="text-xs text-[#999] italic">אור בספרות, במחשבה ובאמנות</p>
+        </div>
+
+        <!-- Book 3: Menorot -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/menorot.png" alt="כריכת הספר מנורות" class="w-full aspect-[2/3] object-cover bg-olive-gold/10">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">מנורות</h4>
+          <p class="text-xs text-[#999] italic">קטלוג</p>
+        </div>
+
+        <!-- Book 4: SheverVeTikun -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/shever-ve-tikun.png" alt="כריכת הספר שבר ותיקון" class="w-full aspect-[2/3] object-cover bg-gray-200">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">שבר ותיקון</h4>
+          <p class="text-xs text-[#999] italic">במחשבה, באמנות ובחברה</p>
+        </div>
+
+        <!-- Book 5: YahidVeYahad -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/yahid-ve-yahad.png" alt="כריכת הספר יחיד ויחד" class="w-full aspect-[2/3] object-cover bg-israel-blue/10">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">יחיד ויחד</h4>
+          <p class="text-xs text-[#999] italic">אנתולוגיית מקורות</p>
+        </div>
+
+        <!-- Book 6: Ad Kan Umikan -->
+        <div class="group cursor-pointer">
+          <div class="relative rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-200">
+            <img src="assets/images/covers/ad-kan-umikan.jpg" alt="כריכת האנתולוגיה עד כאן ומכאן" class="w-full aspect-[2/3] object-cover bg-pomegranate/5">
+          </div>
+          <h4 class="mt-3 text-sm font-semibold text-midnight font-heading">עד כאן ומכאן</h4>
+          <p class="text-xs text-[#999] italic">אנתולוגיה דו-לשונית</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <p class="text-[#666] mb-4">47 מאמרים מאת קולות תרבותיים מובילים בישראל</p>
+        <a href="#" class="text-pomegranate font-heading font-semibold hover:underline">&larr; עיינו בארכיון המאמרים המלא</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 6. SUPPORT & CONTACT: הצטרפו למשימה -->
+  <!-- ============================================ -->
+  <section id="contact" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-midnight text-center mb-12">הצטרפו למשימה שלנו</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Support Artists -->
+        <div class="bg-gallery-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-pomegranate/10 flex items-center justify-center">
+            <svg class="w-8 h-8 text-pomegranate" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">תמכו באמנים</h3>
+          <p class="text-[#666] text-sm leading-relaxed mb-6">
+            תרמו לתמיכה ביוזמה שלנו לאחר 7 באוקטובר עבור אמני עוטף עזה. התרומה מוכרת לצורכי מס.
+          </p>
+          <a href="#" class="inline-block bg-pomegranate hover:bg-pomegranate/90 text-white font-heading font-semibold px-6 py-3 rounded-lg transition-all duration-200">
+            לתרומה
+          </a>
+        </div>
+
+        <!-- For Artists -->
+        <div class="bg-gallery-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-israel-blue/10 flex items-center justify-center">
+            <svg class="w-8 h-8 text-israel-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">לאמנים</h3>
+          <p class="text-[#666] text-sm leading-relaxed mb-6">
+            מידע והנחיות להגשה עבור היוזמה הנוכחית שלנו — שבר ותיקון.
+          </p>
+          <a href="#" class="inline-block border-2 border-night-sky text-night-sky hover:bg-night-sky hover:text-white font-heading font-semibold px-6 py-3 rounded-lg transition-all duration-200">
+            למידע נוסף
+          </a>
+        </div>
+
+        <!-- Stay Connected -->
+        <div class="bg-gallery-white rounded-xl p-10 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-200 text-center">
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-desert-sand/20 flex items-center justify-center">
+            <svg class="w-8 h-8 text-desert-sand" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-midnight mb-3">הישארו מחוברים</h3>
+          <p class="text-[#666] text-sm leading-relaxed mb-6">
+            קבלו עדכונים על יוזמות חדשות, פרסומים ואירועים תרבותיים.
+          </p>
+          <form class="flex flex-col gap-3">
+            <input type="email" placeholder="your@email.com" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-israel-blue/50 text-sm text-left" dir="ltr" required>
+            <button type="submit" class="w-full bg-night-sky hover:bg-midnight text-white font-heading font-semibold py-3 rounded-lg transition-all duration-200">
+              הרשמה
+            </button>
+          </form>
+          <p class="text-xs text-[#999] mt-3">אנחנו מכבדים את הפרטיות שלכם. ניתן לבטל בכל עת.</p>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="text-center mt-12 pt-8 border-t border-gray-100">
+        <p class="text-[#666]">
+          <a href="mailto:info@kerenadi.org" class="text-israel-blue hover:text-pomegranate transition-colors" dir="ltr">info@kerenadi.org</a>
+          <span class="mx-3 text-gray-300">|</span>
+          ירושלים, ישראל
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 7. FOOTER -->
+  <!-- ============================================ -->
+  <footer class="bg-midnight text-gallery-white/70 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Footer Nav -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div>
+          <h4 class="text-gallery-white font-heading font-semibold mb-4 text-sm">אודות</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#hero" class="hover:text-gallery-white hover:underline transition-colors">משימה</a></li>
+            <li><a href="#vision" class="hover:text-gallery-white hover:underline transition-colors">חזון</a></li>
+            <li><a href="#initiatives" class="hover:text-gallery-white hover:underline transition-colors">היסטוריה</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-gallery-white font-heading font-semibold mb-4 text-sm">יוזמות</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#current" class="hover:text-gallery-white hover:underline transition-colors">יוזמה נוכחית</a></li>
+            <li><a href="#initiatives" class="hover:text-gallery-white hover:underline transition-colors">יוזמות עבר</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-gallery-white font-heading font-semibold mb-4 text-sm">משאבים</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#publications" class="hover:text-gallery-white hover:underline transition-colors">פרסומים</a></li>
+            <li><a href="#contact" class="hover:text-gallery-white hover:underline transition-colors">צור קשר</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Memorial -->
+      <div class="text-center pt-8 border-t border-gallery-white/10">
+        <p class="font-heading text-xl font-bold text-gallery-white mb-1">קרן עדי</p>
+        <p class="font-serif italic text-desert-sand mb-4">לזכרה של עדי דרמר (בלומברג) ז"ל<br>1969&ndash;2004</p>
+        <p class="text-xs text-gallery-white/40">
+          קרן עדי | עמותה רשומה (ישראל)<br>
+          &copy; 2005&ndash;2024 כל הזכויות שמורות
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- SCRIPTS -->
+  <!-- ============================================ -->
+  <script src="js/main.js"></script>
+</body>
+</html>
